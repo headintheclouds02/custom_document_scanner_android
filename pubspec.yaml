@@ -1,0 +1,35 @@
+name: document_scanner
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  go_router: ^17.1.0
+  document_scanner_plugin:
+    path: plugins/document_scanner_plugin
+  pdf: ^3.11.3
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.1
+  flutter_pdfview: ^1.4.4
+  flutter_file_saver: ^0.9.0
+  share_plus: ^12.0.1
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+
+  uses-material-design: true
